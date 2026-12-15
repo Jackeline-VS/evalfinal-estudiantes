@@ -55,3 +55,6 @@ frontend/src/
 ├── App.jsx
 └── pages/        Login.jsx, Estudiantes.jsx
 ```
+## Capturas de funcionamiento
+
+Las evidencias del funcionamiento (MySQL, backend iniciado, login con JWT, CRUD completo, token en LocalStorage y diseño responsive) están en la carpeta `capturas/`.
