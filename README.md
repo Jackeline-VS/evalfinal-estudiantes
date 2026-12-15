@@ -1,4 +1,10 @@
 # Evaluación Final - Desarrollo de Aplicaciones Web (UNCP)
+**Apellidos y Nombres:** Vivanco Solano, Jackeline
+**Código:** 2022100549I
+**Curso:** Desarrollo de Aplicaciones Web - Semestre IX
+**Docente:** Dr. Jaime Suasnábar Terrel
+**Facultad de Ingeniería de Sistemas - UNCP**
+
 
 Aplicación web de gestión de estudiantes con **Spring Boot + MySQL + JWT** (backend) y **React + Vite + Axios** (frontend).
 
